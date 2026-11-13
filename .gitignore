@@ -1,0 +1,33 @@
+# Dependências Node.js (backend e frontend)
+node_modules/
+**/node_modules/
+
+# Variáveis de ambiente e informações sensíveis
+#.env
+
+
+# Arquivos gerados pela compilação
+dist/
+build/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Cache
+.cache/
+*.tsbuildinfo
+
+# Arquivos temporários
+*.tmp
+*.temp
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Configurações locais do editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
